@@ -1,2 +1,4 @@
 ## bashrc file shorturl
-`https://git.io/vFC7w`
+```bash
+wget -O .bashrc https://git.io/vFC7w
+```

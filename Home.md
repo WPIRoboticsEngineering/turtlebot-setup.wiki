@@ -6,5 +6,5 @@ wget -O .bashrc https://git.io/vFC7w
 
 To prevent accidental edit of `.bashrc`, run
 ```bash
-chmod u-x .bashrc
+chmod u-w .bashrc
 ```
